@@ -1,0 +1,13 @@
+{
+  	"itemGroup.functionalgolems": "Example Mod Tab",
+	"entity.functionalgolems.clay_golem": "Clay Golem",
+	"item.functionalgolems.golem_wrench": "Golem Wrench",
+
+  	"functionalgolems.configuration.title": "Functional Golems Configs",
+  	"functionalgolems.configuration.section.functionalgolems.common.toml": "Functional Golems Configs",
+  	"functionalgolems.configuration.section.functionalgolems.common.toml.title": "Functional Golems Configs",
+  	"functionalgolems.configuration.items": "Item List",
+  	"functionalgolems.configuration.logDirtBlock": "Log Dirt Block",
+  	"functionalgolems.configuration.magicNumberIntroduction": "Magic Number Text",
+  	"functionalgolems.configuration.magicNumber": "Magic Number"
+}
